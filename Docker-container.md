@@ -11,6 +11,6 @@ It is preferable to run the container with a GPU, but if you don't have one, you
 
 ### Build and run docker container
 #### Run on CPU
-```/docker_scripts/api```
+```./docker_scripts/api```
 #### Run on GPU
-```/docker_scripts/api_gpu```
+```./docker_scripts/api_gpu```
