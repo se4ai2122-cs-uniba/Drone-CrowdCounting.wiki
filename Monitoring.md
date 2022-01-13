@@ -3,8 +3,3 @@ Also an alert manager is defined by prometheus that alerts on slack if the backe
 
 To run the monitoring suite:
 ```/docker_scripts/monitoring```
-
-## Locust
-```bash
-locust -f tests/load_tests/locustfile.py --host http://localhost:8000
-```
