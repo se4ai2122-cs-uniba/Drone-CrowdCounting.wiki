@@ -1,3 +1,14 @@
+## Run the server locally without docker
+
+### Requirements
+- python 3.9
+- [ffmpeg](https://www.ffmpeg.org/)
+
+If you just want to run the api:
+```bash
+pip install -r requirements.txt
+```
+
 The API is accessible at the following endpoints:
 - `/` which gives a welcome message
 - `/docs` which provides a documentation of the API
