@@ -9,6 +9,12 @@ If you just want to run the api:
 pip install -r requirements.txt
 ```
 
+### Run api
+```bash
+python src/api.py
+```
+Those commands will run the api, which will accept requests on port 8000.
+
 The API is accessible at the following endpoints:
 - `/` which gives a welcome message
 - `/docs` which provides a documentation of the API
